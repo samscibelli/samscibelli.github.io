@@ -27,11 +27,11 @@ I have also been featured in the [1MWIS campaign](http://www.1mwis.com/profiles/
 
 # Current Research Interests
 
-***GLUCOSE: the GBT L1544 Unbiased Complex Organics SurvEy ***
+***GLUCOSE: the GBT L1544 Unbiased Complex Organics SurvEy***
 
 GLUCOSE is a Large Legacy program ($>$600\,hours of awarded time) that targets the central dust peak of the prototypical prestellar L1544 in order to characterize the kinematic structure and abundance measurements of a diverse variety of molecule lines, particularly complex ($>6$ atom) and organic (carbon-bearing) species, within the $\sim 36 - 46$\,GHz window of the millimeter radio spectrum (i.e., \textit{Ka}- and \textit{Q}-band). GLUCOSE collects molecular inventory during a key stage of star and planet formation, right at the brink of gravitational collapse.
 
-The first GLUCOSE collaboration paper "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core" has now been published by Nature Astronomy (Scibelli et al., 2026)[https://www.nature.com/articles/s41550-026-03023-0]! We report the first detection of benzonitrile in the prestellar core L1544, and find it is associated with contracting gas from the outer envelope. This suggests that aromatic molecules, the ring-shaped carbon species also found in asteroids, may be carried directly from collapsing clouds into nascent planetary systems. 
+The first GLUCOSE collaboration paper "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core" has now been published by Nature Astronomy [(Scibelli et al., 2026)](https://www.nature.com/articles/s41550-026-03023-0)! We report the first detection of benzonitrile in the prestellar core L1544, and find it is associated with contracting gas from the outer envelope. This suggests that aromatic molecules, the ring-shaped carbon species also found in asteroids, may be carried directly from collapsing clouds into nascent planetary systems. See press release [here](https://public.nrao.edu/news/sniffing-out-secrets-in-a-prestellar-core/)!
 
 ![L1544](/images/PIG474_Scibelli-cloud2-1536x922.jpg)
 
