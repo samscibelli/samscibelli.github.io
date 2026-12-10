@@ -8,9 +8,11 @@ All ADS Listings [here](https://ui.adsabs.harvard.edu/search/filter_database_fq_
 
 Featured Publications: 
 
-* Ferrer Asensio, J., **Scibelli, S.**, L. Steffes, et al., (2026) "Sulphur-bearing molecule survey towards prestellar and starless cores in the Perseus molecular cloud;" accepted to A&A. [[ADS](https://ui.adsabs.harvard.edu/abs/2026arXiv261017556F/abstract), [arxiv](https://arxiv.org/abs/2610.17556)]
+* **Scibelli, S.**, Caselli, P., Xue, C. et al., (2026) "Detection of the Aromatic Molecule Benzonitrile Toward an Accreting Prestellar Core" Nature Astronomy [[Open Access](https://rdcu.be/DSgZn2myZEKa)]
 
-* Cosentino, G., Priestley, F., **Scibelli, S.**, Fontani, F. (2026) "Chemical complexity in feedback from supernova remnants: first detection of PO+ in IC443 and W44;" accepted to A&A. [[ADS](https://ui.adsabs.harvard.edu/abs/2026arXiv261001211C/abstract), [arxiv](https://arxiv.org/abs/2610.01211)]
+* Ferrer Asensio, J., **Scibelli, S.**, Pokorny-Yadav, A., et al., (2026) "Sulphur-bearing molecule survey towards prestellar and starless cores in the Perseus molecular cloud;" A&A, 715, id.A343, 21 pp. [[ADS](https://ui.adsabs.harvard.edu/abs/2026arXiv261017556F/abstract), [arxiv](https://arxiv.org/abs/2610.17556)]
+
+* Cosentino, G., Priestley, F., **Scibelli, S.**, Fontani, F. (2026) "Chemical complexity in feedback from supernova remnants: first detection of PO+ in IC443 and W44;" A&A, 715, id.A259, 14 pp. [[ADS](https://ui.adsabs.harvard.edu/abs/2026arXiv261001211C/abstract), [arxiv](https://arxiv.org/abs/2610.01211)]
 
 * Andras-Letanovszky, H., Shirley, Y., Steffes, L. J., Svoboda, B., Gruber, H., **Scibelli, S.** and Vertachnik, E. (2026) "Deuteration of Organic Molecules as a Probe of Starless Core and Filament Evolution in Barnard 10;" PASP, 138, 9, 094302. [[ADS](https://ui.adsabs.harvard.edu/abs/2026PASP..138i4302A/abstract), [arxiv](https://arxiv.org/abs/2609.00308)]
   
