@@ -27,6 +27,14 @@ I have also been featured in the [1MWIS campaign](http://www.1mwis.com/profiles/
 
 # Current Research Interests
 
+***GLUCOSE: the GBT L1544 Unbiased Complex Organics SurvEy ***
+
+GLUCOSE is a Large Legacy program ($>$600\,hours of awarded time) that targets the central dust peak of the prototypical prestellar L1544 in order to characterize the kinematic structure and abundance measurements of a diverse variety of molecule lines, particularly complex ($>6$ atom) and organic (carbon-bearing) species, within the $\sim 36 - 46$\,GHz window of the millimeter radio spectrum (i.e., \textit{Ka}- and \textit{Q}-band). GLUCOSE collects molecular inventory during a key stage of star and planet formation, right at the brink of gravitational collapse.
+
+The first GLUCOSE collaboration paper "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core" has now been published by Nature Astronomy (Scibelli et al., 2026)[https://www.nature.com/articles/s41550-026-03023-0]! We report the first detection of benzonitrile in the prestellar core L1544, and find it is associated with contracting gas from the outer envelope. This suggests that aromatic molecules, the ring-shaped carbon species also found in asteroids, may be carried directly from collapsing clouds into nascent planetary systems. 
+
+![L1544](/images/PIG474_Scibelli-cloud2-1536x922.jpg)
+
 ***Deuteration Traces Nascent Complex Organic Chemistry in IRAS 16293E***
 
 In [Scibelli, et al., 2025b](https://arxiv.org/abs/2508.04762) we look into the early presence of complex organic molecules or COMs (carbon-bearing with six or more atoms) in the prestellar core IRAS 16293E, which is a dense nursery of gas and dust that will eventually collapse to create a star like our Sun. It is still debated how much of the COM inventory is inherited to the next stages of star and planet formation, and so COMs with deuterium (the heavier hydrogen) can better probe chemical histories throughout the different stages because the degree of deuteration is ‘locked in’ early during the prestellar stage. We find striking similarities between relative molecular ratios and D/H values of singly deuterated and doubly deuterated methanol (CH2DOH and CHD2OH, respectively) when comparing IRAS 16293E to the nearby A and B protostars, as well as to a heterogeneous sample of other prestellar cores, protostars, and the comet 67P/Churyumov-Gerasimenko! Our results strongly support the idea of COM inheritance from the prestellar to protostellar phase!
